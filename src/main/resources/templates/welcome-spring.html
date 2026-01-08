@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Welcome Spring</title>
+<!-- [th:]はthymleaf用 -->
+<!-- コンテキストルート(アプリの最上位パス)からのパス名を指定
+　　src/main/resources/staticの下はサーバにデプロイするときに
+　　コンテキストルートにコピーされる-->
+<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+	<h1>Hello</h1>
+
+	<h2>Welcome Spring</h2>
+
+</body>
+</html>
